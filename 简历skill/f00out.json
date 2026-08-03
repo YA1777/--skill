@@ -1,0 +1,86 @@
+{
+  "counts": {
+    "high": 1,
+    "low": 1,
+    "info": 4
+  },
+  "findings": [
+    {
+      "rule": "Q-MATCH",
+      "severity": "high",
+      "locator": "项目组合",
+      "message": "组合缺口：AI 1 个。已满配 5/6 槽。\n  AI 槽最接近的是《商品图文多模态生成平台》（0 分）\n  这是既有经历的事实陈述，不是写法缺陷。",
+      "evidence": [],
+      "confidence": 10,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "R-DESC",
+      "severity": "low",
+      "locator": "项目经历章节",
+      "message": "项目未按时间倒序排列。招聘方默认最新在前。",
+      "evidence": [],
+      "confidence": 7,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-OLD-C1",
+      "severity": "info",
+      "locator": "《企业知识库智能问答系统》",
+      "message": "系统类型符合老项目（内部/toG/toB），但技术栈里出现现代分布式组件，不满足传统栈条件。",
+      "evidence": [],
+      "confidence": 8,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-OLD-C1",
+      "severity": "info",
+      "locator": "《商品图文多模态生成平台》",
+      "message": "系统类型符合老项目（内部/toG/toB），但技术栈里出现现代分布式组件，不满足传统栈条件。",
+      "evidence": [],
+      "confidence": 8,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-OLD-C2",
+      "severity": "info",
+      "locator": "《市级政务一体化审批平台》",
+      "message": "技术栈符合传统栈，但系统类型不是内部/toG/toB。",
+      "evidence": [],
+      "confidence": 8,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-SCORE",
+      "severity": "info",
+      "locator": "配额打分矩阵",
+      "message": "每个项目对四类槽位的匹配分（阈值 40 分以上才可占槽）：\n  市级政务一体化审批平台: AI=0 电商=0 IoT=0 老=55（C1=✓ C2=✗）\n  省属高校教务管理系统: AI=0 电商=25 IoT=0 老=100（C1=✓ C2=✓）\n  智慧工厂设备接入平台: AI=0 电商=0 IoT=100 老=10（C1=✗ C2=✗）\n  母婴品类电商商城: AI=0 电商=100 IoT=0 老=0（C1=✗ C2=✗）\n  企业知识库智能问答系统: AI=100 电商=0 IoT=0 老=45（C1=✗ C2=✓）\n  商品图文多模态生成平台: AI=0 电商=50 IoT=0 老=45（C1=✗ C2=✓）",
+      "evidence": [],
+      "confidence": 10,
+      "needs_input": false,
+      "question": ""
+    }
+  ],
+  "needs_input": [
+    {
+      "rule": "T-LEGACY-NEW",
+      "severity": "medium",
+      "locator": "《企业知识库智能问答系统》2023.07-2024.08",
+      "message": "这是一个偏内部/政务/toB 类系统（命中：['内部']），但段落里出现现代/AI 概念：['langchain', 'milvus', 'qwen']。 请确认这些技术在项目期内确实已投入使用，而不是后来补写进简历的。",
+      "evidence": [
+        "2023.07-2024.08",
+        "langchain",
+        "milvus",
+        "qwen"
+      ],
+      "confidence": 7,
+      "needs_input": true,
+      "question": "《企业知识库智能问答系统》2023.07-2024.08 期间真的用了 ['langchain', 'milvus', 'qwen'] 吗？如果是后期改造或外部系统集成，请在项目里写清时间点。"
+    }
+  ]
+}

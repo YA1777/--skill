@@ -1,0 +1,92 @@
+{
+  "counts": {
+    "high": 1,
+    "medium": 1,
+    "low": 1,
+    "info": 3
+  },
+  "findings": [
+    {
+      "rule": "S-SCALE",
+      "severity": "high",
+      "locator": "《医药电商订单中心》vs 大连数联科技有限公司",
+      "message": "公司规模写的是 研发团队规模 20 人，但这个项目里出现 12 万 这种量级。小团队支撑这个体量，面试官会追问口径。",
+      "evidence": [
+        "研发团队规模 20 人",
+        "12 万"
+      ],
+      "confidence": 8,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-CO-COUNT",
+      "severity": "medium",
+      "locator": "工作经历章节",
+      "message": "公司共 3 家，要求 2 家。",
+      "evidence": [
+        "沈阳启明信息技术有限公司",
+        "大连数联科技有限公司",
+        "北京云智数据技术有限公司"
+      ],
+      "confidence": 10,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "R-DESC",
+      "severity": "low",
+      "locator": "项目经历章节",
+      "message": "项目未按时间倒序排列。招聘方默认最新在前。",
+      "evidence": [],
+      "confidence": 7,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-MATCH",
+      "severity": "info",
+      "locator": "项目组合",
+      "message": "组合满配 6/6 槽。",
+      "evidence": [],
+      "confidence": 10,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-OLD-C1",
+      "severity": "info",
+      "locator": "《企业制度知识库问答系统》",
+      "message": "系统类型符合老项目（内部/toG/toB），但技术栈里出现现代分布式组件，不满足传统栈条件。",
+      "evidence": [],
+      "confidence": 8,
+      "needs_input": false,
+      "question": ""
+    },
+    {
+      "rule": "Q-SCORE",
+      "severity": "info",
+      "locator": "配额打分矩阵",
+      "message": "每个项目对四类槽位的匹配分（阈值 40 分以上才可占槽）：\n  高校学工信息管理系统: AI=0 电商=0 IoT=0 老=100（C1=✓ C2=✓）\n  市级人社业务经办系统: AI=0 电商=0 IoT=0 老=100（C1=✓ C2=✓）\n  车间安全帽佩戴检测系统: AI=70 电商=0 IoT=0 老=10（C1=✗ C2=✗）\n  医药电商订单中心: AI=0 电商=100 IoT=0 老=0（C1=✗ C2=✗）\n  冷链仓储环境监测平台: AI=25 电商=0 IoT=100 老=0（C1=✗ C2=✗）\n  企业制度知识库问答系统: AI=100 电商=0 IoT=0 老=45（C1=✗ C2=✓）",
+      "evidence": [],
+      "confidence": 10,
+      "needs_input": false,
+      "question": ""
+    }
+  ],
+  "needs_input": [
+    {
+      "rule": "R-OVL-CO",
+      "severity": "low",
+      "locator": "沈阳启明信息技术有限公司 与 大连数联科技有限公司",
+      "message": "两段任职重叠 2 个月，但已标注实习/兼职或落在在校期间，视为合法。",
+      "evidence": [
+        "2019.03-2019.09",
+        "2019.07-2022.08"
+      ],
+      "confidence": 7,
+      "needs_input": true,
+      "question": "沈阳启明信息技术有限公司 与 大连数联科技有限公司 重叠 2 个月，其中哪一段是实习、兼职或顾问？"
+    }
+  ]
+}

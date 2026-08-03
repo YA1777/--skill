@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\项目案例\简历skill\.claude\skills\resume-audit-cn\bin\audit.py", line 1454, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "D:\项目案例\简历skill\.claude\skills\resume-audit-cn\bin\audit.py", line 1450, in main
+    return args.func(args)
+           ^^^^^^^^^^^^^^^
+  File "D:\项目案例\简历skill\.claude\skills\resume-audit-cn\bin\audit.py", line 1356, in cmd_validate
+    result = aud.run_all(raw_text if lvl < 3 else "")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\项目案例\简历skill\.claude\skills\resume-audit-cn\bin\audit.py", line 1118, in run_all
+    self.rule_char(raw_text)
+  File "D:\项目案例\简历skill\.claude\skills\resume-audit-cn\bin\audit.py", line 344, in rule_char
+    for wrong, right in self.TYPO_S.items():
+                        ^^^^^^^^^^^
+AttributeError: 'Auditor' object has no attribute 'TYPO_S'
